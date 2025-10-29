@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Node / Angular
+frontend/notes-app/node_modules/
+frontend/notes-app/dist/
+frontend/notes-app/.angular/
+npm-debug.log*
+
+# .NET
+backend/NotesApi/bin/
+backend/NotesApi/obj/
+*.user
+*.suo
+*.swp
+*.tmp
+*.db-shm
+*.db-wal
+
+# Env / local
+.env
+.env.*
+
+

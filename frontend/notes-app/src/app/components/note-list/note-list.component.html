@@ -1,0 +1,19 @@
+<div class="toolbar">
+  <button (click)="create()">New Note</button>
+</div>
+
+<div *ngIf="loading">Loading...</div>
+<ul *ngIf="!loading">
+  <li *ngFor="let n of notes">
+    <strong>{{ n.title }}</strong>
+    <button (click)="edit(n)">Edit</button>
+    <button (click)="delete(n)">Delete</button>
+    <div class="content">{{ n.content }}</div>
+    <small>Created: {{ n.createdAt | date:'short' }}</small>
+    <small *ngIf="n.updatedAt"> • Updated: {{ n.updatedAt | date:'short' }}</small>
+  </li>
+  
+</ul>
+
+
+
